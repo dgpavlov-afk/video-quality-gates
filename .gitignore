@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.lipsync_cache.json
+*.task
+*.mp4
+*.mov
+*.wav
